@@ -1,0 +1,46 @@
+{
+  "small": {
+    "clips": 36,
+    "language_accuracy": 0.639,
+    "unconstrained_accuracy": 0.958,
+    "accuracy_by_category": {
+      "command": 0.5,
+      "command_lookalike": 0.75,
+      "english": 1.0,
+      "hindi": 1.0,
+      "hinglish": 0.0,
+      "marathi": 0.8,
+      "self_correction": 0.6
+    },
+    "wer_by_language": {
+      "en": 0.0451,
+      "hi": 0.3308,
+      "hinglish": 0.5221,
+      "mr": 0.95
+    },
+    "cer_by_language": {
+      "en": 0.0268,
+      "hi": 0.0992,
+      "hinglish": 0.2182,
+      "mr": 0.3681
+    },
+    "script_mismatches": 0,
+    "routing_accuracy": 0.972,
+    "fact_preservation": 0.812,
+    "self_correction_accuracy": 0.6,
+    "llm_failures": 0,
+    "llm_dropped_facts_clips": 0,
+    "script_consistency": 1.0,
+    "stt_ms_p50": 2577.8,
+    "stt_ms_p95": 2926.5,
+    "total_ms_p50": 3389.0,
+    "total_ms_p95": 4402.5,
+    "confusion": {
+      "en→en": 14,
+      "hi→hi": 5,
+      "hinglish→hi": 12,
+      "mr→hi": 1,
+      "mr→mr": 4
+    }
+  }
+}

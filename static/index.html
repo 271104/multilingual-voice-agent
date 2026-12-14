@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multilingual Voice Agent</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Multilingual Voice Agent</h1>
+    <p class="sub">Hinglish-aware dictation and voice Q&amp;A · faster-whisper · Groq · edge-tts</p>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="dictation">Dictation</button>
+      <button class="tab" data-tab="agent">Voice Agent</button>
+      <button class="tab" data-tab="recorder">Dataset Recorder</button>
+    </nav>
+    <div id="health" class="health"></div>
+  </header>
+
+  <main>
+    <!-- ============ DICTATION ============ -->
+    <section id="tab-dictation" class="panel active">
+      <div class="controls">
+        <label>Output script
+          <select id="d-script">
+            <option value="auto">Auto (Hinglish → Roman)</option>
+            <option value="latin">Roman / Latin</option>
+            <option value="native">Native (Devanagari…)</option>
+          </select>
+        </label>
+        <label>Tone
+          <select id="d-tone">
+            <option value="neutral">Neutral</option>
+            <option value="professional">Professional</option>
+            <option value="casual">Casual</option>
+          </select>
+        </label>
+        <label>Language
+          <select id="d-lang" class="lang-select"></select>
+        </label>
+      </div>
+
+      <button class="mic" id="d-mic" aria-label="Record"><span class="dot"></span><span class="label">Tap to dictate</span></button>
+      <p class="hint">Try: “kal meeting 4 baje hai, nahi nahi, 5 baje”. To edit, add “isko formal bana do” at the end, or tap again and say only that.</p>
+
+      <label class="block">Your text
+        <textarea id="d-output" rows="6" placeholder="Dictated text appears here. You can edit it too."></textarea>
+      </label>
+      <div class="row-buttons">
+        <button class="secondary" id="d-copy">Copy</button>
+        <button class="secondary" id="d-clear">Clear</button>
+      </div>
+
+      <div id="d-details" class="details hidden"></div>
+    </section>
+
+    <!-- ============ AGENT ============ -->
+    <section id="tab-agent" class="panel">
+      <div class="controls">
+        <label>Language
+          <select id="a-lang" class="lang-select"></select>
+        </label>
+      </div>
+      <button class="mic" id="a-mic" aria-label="Record"><span class="dot"></span><span class="label">Tap to ask</span></button>
+      <p class="hint">Ask a question in English, Hindi, Marathi or Hinglish. The reply is spoken in the same language.</p>
+      <div id="a-log" class="chat"></div>
+      <div id="a-details" class="details hidden"></div>
+    </section>
+
+    <!-- ============ RECORDER ============ -->
+    <section id="tab-recorder" class="panel">
+      <p class="hint left">Read each sentence naturally, the way you would really speak it. Each recording is saved to
+        <code>eval/clips/</code> and labelled in <code>eval/dataset.csv</code>. Then run <code>python eval/run_eval.py</code>.</p>
+      <div class="controls">
+        <label>Speaker name <input id="r-speaker" placeholder="e.g. shubham" /></label>
+        <label>Prompt
+          <select id="r-prompt"></select>
+        </label>
+      </div>
+      <p id="r-progress" class="hint left"></p>
+      <div class="prompt-card">
+        <div class="meta" id="r-meta"></div>
+        <div class="say" id="r-say"></div>
+        <div class="expect" id="r-expect"></div>
+      </div>
+      <button class="mic" id="r-mic" aria-label="Record"><span class="dot"></span><span class="label">Tap to record</span></button>
+      <div class="row-buttons">
+        <button class="secondary" id="r-prev">← Previous</button>
+        <button class="secondary" id="r-next">Next →</button>
+      </div>
+      <p id="r-status" class="status"></p>
+      <div id="r-last" class="row-buttons hidden">
+        <audio id="r-audio" controls></audio>
+        <button class="secondary" id="r-redo">Record it again</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Built by Shubham · audio is processed on your server and not stored, except clips you save in Dataset Recorder.</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

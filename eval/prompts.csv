@@ -1,0 +1,37 @@
+id,category,language,spoken_text,ideal_output,target_script,must_keep,must_drop,is_command,spoken_devanagari
+en01,english,en,Please send the quarterly report to Priya by Friday.,Please send the quarterly report to Priya by Friday.,auto,Priya;friday,,0,
+en02,english,en,The meeting has been moved to 4:30 tomorrow evening.,The meeting has been moved to 4:30 tomorrow evening.,auto,4:30,,0,
+en03,english,en,"Um, I think we should, uh, order 25 units this week.",I think we should order 25 units this week.,auto,25,,0,
+en04,english,en,Transfer 12500 rupees to Rahul's account today.,"Transfer ₹12,500 to Rahul's account today.",auto,12500;Rahul,,0,
+en05,english,en,Can you share the slides before the call on Monday?,Can you share the slides before the call on Monday?,auto,monday,,0,
+hi01,hindi,hi,मुझे कल तक रिपोर्ट भेज दो।,मुझे कल तक रिपोर्ट भेज दो।,native,,,0,
+hi02,hindi,hi,राहुल को बोलो कि पेमेंट आज ही कर दे।,राहुल को बोलो कि पेमेंट आज ही कर दे।,native,राहुल,,0,
+hi03,hindi,hi,आज शाम को बारिश होने वाली है छाता ले जाना।,"आज शाम को बारिश होने वाली है, छाता ले जाना।",native,,,0,
+hi04,hindi,hi,मेरा ऑर्डर अभी तक नहीं आया है।,मेरा ऑर्डर अभी तक नहीं आया है।,native,,,0,
+hi05,hindi,hi,हम लोग रविवार को दिल्ली जा रहे हैं।,हम लोग रविवार को दिल्ली जा रहे हैं।,native,दिल्ली,,0,
+mr01,marathi,mr,मला उद्या सकाळी ऑफिसला जायचं आहे.,मला उद्या सकाळी ऑफिसला जायचं आहे.,native,,,0,
+mr02,marathi,mr,तू आज संध्याकाळी घरी कधी येणार आहेस?,तू आज संध्याकाळी घरी कधी येणार आहेस?,native,,,0,
+mr03,marathi,mr,राहुलला सांग की मीटिंग पुढे ढकलली आहे.,राहुलला सांग की मीटिंग पुढे ढकलली आहे.,native,राहुल,,0,
+mr04,marathi,mr,आज खूप ट्रॅफिक होतं म्हणून मला उशीर झाला.,आज खूप ट्रॅफिक होतं म्हणून मला उशीर झाला.,native,,,0,
+mr05,marathi,mr,आपण पुण्याला शनिवारी जाऊया का?,आपण पुण्याला शनिवारी जाऊया का?,native,पुण्या,,0,
+hg01,hinglish,hinglish,"kal meeting hai, please sab log time pe aa jana","Kal meeting hai, please sab log time pe aa jana.",latin,,,0,"कल मीटिंग है, प्लीज सब लोग टाइम पे आ जाना"
+hg02,hinglish,hinglish,"bhai mera order abhi tak deliver nahi hua, can you check?","Bhai, mera order abhi tak deliver nahi hua, can you check?",latin,,,0,"भाई मेरा ऑर्डर अभी तक डिलीवर नहीं हुआ, कैन यू चेक?"
+hg03,hinglish,hinglish,mujhe Friday tak 4500 rupees transfer karne hain,"Mujhe Friday tak ₹4,500 transfer karne hain.",latin,4500;friday,,0,मुझे फ्राइडे तक 4500 रुपीज ट्रांसफर करने हैं
+hg04,hinglish,hinglish,"report ready hai, bas final review baaki hai","Report ready hai, bas final review baaki hai.",latin,,,0,"रिपोर्ट रेडी है, बस फाइनल रिव्यू बाकी है"
+hg05,hinglish,hinglish,Priya ko bolo ki client call 5 baje hai,Priya ko bolo ki client call 5 baje hai.,latin,Priya;5,,0,प्रिया को बोलो कि क्लाइंट कॉल 5 बजे है
+hg06,hinglish,hinglish,"actually mujhe kal tak product chahiye, can you arrange that?","Actually, mujhe kal tak product chahiye, can you arrange that?",latin,,,0,"एक्चुअली मुझे कल तक प्रोडक्ट चाहिए, कैन यू अरेंज दैट?"
+sc01,self_correction,en,"Let's meet at 4, no wait, at 5 pm.",Let's meet at 5 pm.,auto,5,4,0,
+sc02,self_correction,hinglish,"meeting Monday ko hai, nahi nahi, Tuesday ko",Meeting Tuesday ko hai.,latin,tuesday,monday,0,"मीटिंग मंडे को है, नहीं नहीं, ट्यूजडे को"
+sc03,self_correction,en,"Send it to Rahul, sorry, I mean Rohan.",Send it to Rohan.,auto,Rohan,Rahul,0,
+sc04,self_correction,hinglish,"3 kilo chawal lana, actually 5 kilo",5 kilo chawal lana.,latin,5,3,0,"3 किलो चावल लाना, एक्चुअली 5 किलो"
+sc05,self_correction,en,"The budget is 20000, no no, 25000 rupees.","The budget is ₹25,000.",auto,25000,20000,0,
+cmd01,command,en,make this more formal,,auto,,,1,
+cmd02,command,hinglish,isko formal bana do,,auto,,,1,इसको फॉर्मल बना दो
+cmd03,command,en,make it shorter,,auto,,,1,
+cmd04,command,hinglish,isko English mein translate karo,,auto,,,1,इसको इंग्लिश में ट्रांसलेट करो
+cmd05,command,en,delete the last sentence,,auto,,,1,
+cmd06,command,hinglish,isko thoda chhota kar do,,auto,,,1,इसको थोड़ा छोटा कर दो
+neg01,command_lookalike,en,Make sure you send this file to the client.,Make sure you send this file to the client.,auto,,,0,
+neg02,command_lookalike,en,This is a formal invitation for the annual meeting.,This is a formal invitation for the annual meeting.,auto,,,0,
+neg03,command_lookalike,hinglish,ye chhota sa kaam kar do please,Ye chhota sa kaam kar do please.,latin,,,0,ये छोटा सा काम कर दो प्लीज
+neg04,command_lookalike,en,Please remove my name from the mailing list.,Please remove my name from the mailing list.,auto,,,0,
